@@ -88,7 +88,6 @@ Successfully implemented and executed a Jenkins CI/CD pipeline to automate the b
 
 
 
-\### GitHub Repository
-
-https://github.com/lekshmilechu35/devops-internship-task-2
+\### Name: Lekshmi A
+\###Elevate Labs Internship Task2
 
